@@ -1,0 +1,18 @@
+# Local OpenClaw workspace state
+.openclaw/
+
+# Personal working memory and runtime artifacts
+USER.md
+MEMORY.md
+TOOLS.md
+memory/*.md
+memory/*.json
+!memory/.gitkeep
+
+# Local environment files
+.env
+.env.*
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
